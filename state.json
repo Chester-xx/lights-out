@@ -1,7 +1,7 @@
 {
   "api": {
-    "fails": 1,
-    "up": true
+    "fails": 2,
+    "up": false
   },
   "cloudflare": {
     "fails": 0,
