@@ -12,7 +12,7 @@
     "up": true
   },
   "frontend": {
-    "fails": 0,
+    "fails": 1,
     "up": true
   }
 }
